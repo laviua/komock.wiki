@@ -50,3 +50,19 @@ public class SimpleJavaMockServer {
 The FirstRoute added by configuration.
 
 The SecondRoute added by additional method call in runtime.
+
+```
+Testing by curl:
+```
+curl http://127.0.0.1:9090/testUrl
+```
+You should get the following response:
+```
+{"name" : "value"}
+```
+curl http://127.0.0.1:9090/testUrl2
+```
+You should get the following response:
+```
+hey, this is a response!
+```
