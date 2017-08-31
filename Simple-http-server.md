@@ -51,8 +51,10 @@ The FirstRoute added by configuration.
 
 The SecondRoute added by additional method call in runtime.
 
-```
-Testing by curl:
+
+**Testing by curl**:
+
+Run
 ```
 curl http://127.0.0.1:9090/testUrl
 ```
@@ -60,9 +62,12 @@ You should get the following response:
 ```
 {"name" : "value"}
 ```
+Run
+```
 curl http://127.0.0.1:9090/testUrl2
 ```
 You should get the following response:
 ```
 hey, this is a response!
 ```
+
