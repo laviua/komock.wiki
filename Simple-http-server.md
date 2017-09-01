@@ -1,3 +1,4 @@
+**Java based config**
 ```
 package ua.com.lavi.komock;
 
@@ -50,6 +51,29 @@ public class SimpleJavaMockServer {
 The FirstRoute added by configuration.
 
 The SecondRoute added by additional method call in runtime.
+
+
+**Equals yaml config**
+
+```
+httpServers:
+  -
+    name: simple
+    port: 9090
+    routes:
+      -
+        httpMethod: GET
+        url: /testUrl
+        contentType: application/json
+        responseBody: '{"name" : "value"}'
+        code: 200
+      -
+        httpMethod: GET
+        url: /testUrl2
+        contentType: text/plain
+        responseBody: hey, this is a response!
+        code: 200
+```
 
 
 **Testing by curl**:
