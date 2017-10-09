@@ -2,11 +2,11 @@
 ```
 package ua.com.lavi.komock;
 
-import ua.com.lavi.komock.engine.model.HttpMethod;
-import ua.com.lavi.komock.engine.model.config.http.HttpServerProperties;
-import ua.com.lavi.komock.engine.model.config.http.RouteProperties;
-import ua.com.lavi.komock.engine.server.MockServer;
-import ua.com.lavi.komock.engine.server.UnsecuredMockServer;
+import ua.com.lavi.komock.http.server.MockServer;
+import ua.com.lavi.komock.http.server.UnsecuredMockServer;
+import ua.com.lavi.komock.model.HttpMethod;
+import ua.com.lavi.komock.model.config.http.HttpServerProperties;
+import ua.com.lavi.komock.model.config.http.RouteProperties;
 
 import java.util.Collections;
 
