@@ -14,6 +14,7 @@ httpServers:
         responseBody: '{}'
         code: 200
         logRequest: true
+        logRequestTemplate: "\r\nUrl: ${url} \r\nBody: ${body} \r\nHeaders: ${headers}"
       -
         httpMethod: POST
         url: /*
@@ -21,6 +22,7 @@ httpServers:
         responseBody: '{}'
         code: 200
         logRequest: true
+        logRequestTemplate: "\r\nUrl: ${url} \r\nBody: ${body} \r\nHeaders: ${headers}"
       -
         httpMethod: PUT
         url: /*
@@ -28,6 +30,7 @@ httpServers:
         responseBody: '{}'
         code: 200
         logRequest: true
+        logRequestTemplate: "\r\nUrl: ${url} \r\nBody: ${body} \r\nHeaders: ${headers}"
       -
         httpMethod: PATCH
         url: /*
@@ -35,6 +38,7 @@ httpServers:
         responseBody: '{}'
         code: 200
         logRequest: true
+        logRequestTemplate: "\r\nUrl: ${url} \r\nBody: ${body} \r\nHeaders: ${headers}"
       -
         httpMethod: DELETE
         url: /*
@@ -42,4 +46,6 @@ httpServers:
         responseBody: '{}'
         code: 200
         logRequest: true
+        logRequestTemplate: "\r\nUrl: ${url} \r\nBody: ${body} \r\nHeaders: ${headers}"
+
 ````
